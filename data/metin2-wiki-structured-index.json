@@ -2,7 +2,7 @@
   "_meta": {
     "title": "ASHEN REALM — parsed official Metin2 Wiki template index",
     "source": "Raw wikitext extracted from Gameforge Metin2 Wiki",
-    "generatedAt": "2026-11-30T15:42:53.812Z",
+    "generatedAt": "2026-12-07T15:41:24.870Z",
     "inputPages": 2091,
     "pagesWithRawWikitext": 2091,
     "pagesWithTemplates": 2091,
@@ -371857,7 +371857,7 @@
         "Items/Event"
       ],
       "sourceStatus": "official_wiki_page_fetched",
-      "rawWikitextLength": 2336,
+      "rawWikitextLength": 2350,
       "templateCount": 29,
       "templates": [
         {
@@ -371879,7 +371879,7 @@
             "Other": "*{{Ti|Okey Card Set}} can only be received during the Event, otherwise you will receive nothing\n*Not to be confused with {{Ti|Golden Okey Chest}}\n\n<!-- Acceptable tags: Chest, Fishing, Mounts, Pets, Upgrade, Quest, Costumes, Item-Shop, Potions, Event, Books, Other -->",
             "Category": "Chest",
             "Category2": "Event\n\n\n<!-- Only when 'Category' is Chest. Use 16px Ti -->",
-            "Content-items": "*{{Ti|Agate}}\n*{{Ti|Blessing Scroll B}}\n*{{Ti|Blue Dragon Egg}}\n*{{Ti|Boost Book Chest}}\n*{{Ti|Cor Draconis (Mystical)}}\n*{{Ti|Cor Draconis (Precious)}}\n*{{Ti|Ellie (seal)}} (30d)\n*{{Ti|Enchant Item B}}\n*{{Ti|Enchant Item+}}\n*{{Ti|Glimmerstone}} 200x\n*{{Ti|Magic Stone}}\n*{{Ti|Manny (seal)}} (30d)\n*{{Ti|Moonstone}}\n*{{Ti|Nemere's Egg}}\n*{{Ti|Okey Card Set}} / Nothing\n*{{Ti|Personal Premium Shop}} (1d)\n*{{Ti|Potion of Wisdom}} (3h)\n*{{Ti|Razador's Egg}}\n*{{Ti|Reinforce Item B}}\n*{{Ti|Soul Stone+}}\n*{{Ti|Teleportation Ring}}\n*{{Ti|Titanium Dioxide}}\n*{{Ti|Ward Book Chest}}\n*{{Ti|White Pearl}}\n*{{Ti|Wind Shoes}} (1d)",
+            "Content-items": "*{{Ti|Agate}}\n*{{Ti|Blessing Scroll B}}\n*{{Ti|Blue Dragon Egg}}\n*{{Ti|Boost Book Chest}}\n*{{Ti|Cor Draconis (Mystical)}}\n*{{Ti|Cor Draconis (Precious)}}\n*{{Ti|Ellie (seal)}} (30d)\n*{{Ti|Enchant Item B}}\n*{{Ti|Enchant Item+}}\n*{{Ti|Glimmerstone}} 200x\n*{{Ti|Magic Stone}} (untradeable)\n*{{Ti|Manny (seal)}} (30d)\n*{{Ti|Moonstone}}\n*{{Ti|Nemere's Egg}}\n*{{Ti|Okey Card Set}} / Nothing\n*{{Ti|Personal Premium Shop}} (1d)\n*{{Ti|Potion of Wisdom}} (3h)\n*{{Ti|Razador's Egg}}\n*{{Ti|Reinforce Item B}}\n*{{Ti|Soul Stone+}}\n*{{Ti|Teleportation Ring}}\n*{{Ti|Titanium Dioxide}}\n*{{Ti|Ward Book Chest}}\n*{{Ti|White Pearl}}\n*{{Ti|Wind Shoes}} (1d)",
             "Content-other": "*{{Ti|Lord Sash (noble)}}\n\n<!-- Only when 'Category' is Costumes -->",
             "App-men": "<!-- \n<gallery widths=110px heights=170px perrow=5>\nFile names\n</gallery>\n-->",
             "App-women": "<!-- \n<gallery widths=110px heights=170px perrow=5>\nFile names\n</gallery>\n-->"
@@ -372418,7 +372418,7 @@
         "Items/Event"
       ],
       "sourceStatus": "official_wiki_page_fetched",
-      "rawWikitextLength": 2291,
+      "rawWikitextLength": 2305,
       "templateCount": 26,
       "templates": [
         {
@@ -372440,7 +372440,7 @@
             "Other": "*{{Ti|Okey Card Set}} can only be received during the Event, otherwise you will receive nothing\n*Not to be confused with {{Ti|Silver Okey Chest}}\n\n<!-- Acceptable tags: Chest, Fishing, Mounts, Pets, Upgrade, Quest, Costumes, Item-Shop, Potions, Event, Books, Other -->",
             "Category": "Chest",
             "Category2": "Event\n\n\n<!-- Only when 'Category' is Chest. Use 16px Ti -->",
-            "Content-items": "*{{Ti|Blessing Scroll B}}\n*{{Ti|Boost Book Chest}}\n*{{Ti|Cor Draconis (Noble)}}\n*{{Ti|Cor Draconis (Normal)}}\n*{{Ti|Enchant Item B}}\n*{{Ti|Enchant Item+}}\n*{{Ti|Glimmerstone}} 60x\n*{{Ti|Magic Stone}}\n*{{Ti|Monkey Egg}}\n*{{Ti|Nemere's Egg}}\n*{{Ti|Okey Card Set}} / Nothing\n*{{Ti|Personal Premium Shop}} (1d)\n*{{Ti|Potion of Wisdom}} (3h)\n*{{Ti|Razador's Egg}}\n*{{Ti|Reinforce Item B}}\n*{{Ti|Spider Egg}}\n*{{Ti|Teleportation Ring}}\n*{{Ti|Ward Book Chest}}\n*{{Ti|Wind Shoes}} (1d)",
+            "Content-items": "*{{Ti|Blessing Scroll B}}\n*{{Ti|Boost Book Chest}}\n*{{Ti|Cor Draconis (Noble)}}\n*{{Ti|Cor Draconis (Normal)}}\n*{{Ti|Enchant Item B}}\n*{{Ti|Enchant Item+}}\n*{{Ti|Glimmerstone}} 60x\n*{{Ti|Magic Stone}} (untradeable)\n*{{Ti|Monkey Egg}}\n*{{Ti|Nemere's Egg}}\n*{{Ti|Okey Card Set}} / Nothing\n*{{Ti|Personal Premium Shop}} (1d)\n*{{Ti|Potion of Wisdom}} (3h)\n*{{Ti|Razador's Egg}}\n*{{Ti|Reinforce Item B}}\n*{{Ti|Spider Egg}}\n*{{Ti|Teleportation Ring}}\n*{{Ti|Ward Book Chest}}\n*{{Ti|Wind Shoes}} (1d)",
             "Content-other": "*100.000 [[EXP]] points\n*{{Ti|Lord Sash (basic)}}\n*{{Ti|Yang|100.000 Yang}}\n*{{Ti|Yang|300.000 Yang}}\n*{{Ti|Yang|500.000 Yang}}\n\n<!-- Only when 'Category' is Costumes -->",
             "App-men": "<!-- \n<gallery widths=110px heights=170px perrow=5>\nFile names\n</gallery>\n-->",
             "App-women": "<!-- \n<gallery widths=110px heights=170px perrow=5>\nFile names\n</gallery>\n-->"
